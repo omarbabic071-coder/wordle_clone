@@ -7,3 +7,10 @@
 button {
   cursor: pointer;
 }
+
+body {
+  background-color: #0c0c0c;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
